@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Practica6</string>
+    <string name="titulo">TÍTULO</string>
+    <string name="subtitulo">Subtítulo de la aplicación</string>
+    <string name="contador_titulo">CONTADOR</string>
+    <string name="galeria_titulo">GALERÍA</string>
+    <string name="descripcion_tecnica">DESCRIPCIÓN</string>
+    <string name="descripcion">Esta es una descripción de ejemplo para la aplicación.</string>
+    <string name="no_camera_app">No hay aplicación de cámara disponible</string>
+    <string name="camera_error">Error al abrir la cámara</string>
+    <string name="camera_permission_granted">Permiso de cámara concedido</string>
+    <string name="camera_permission_denied">Permiso de cámara denegado</string>
+</resources>

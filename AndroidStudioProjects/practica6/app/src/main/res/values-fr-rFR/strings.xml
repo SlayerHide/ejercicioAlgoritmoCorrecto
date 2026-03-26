@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pratique6</string>
+    <string name="titulo">TITRE</string>
+    <string name="subtitulo">Sous-titre de l\'application</string>
+    <string name="contador_titulo">COMPTEUR</string>
+    <string name="galeria_titulo">GALERIE</string>
+    <string name="descripcion_tecnica">DESCRIPTION</string>
+    <string name="descripcion">Ceci est une description d\'exemple pour l\'application. Elle montre comment le texte s\'affiche dans différentes langues avec la nouvelle interface soviétique.</string>
+    <string name="no_camera_app">Aucune application d\'appareil photo disponible</string>
+    <string name="camera_error">Erreur lors de l\'ouverture de l\'appareil photo</string>
+    <string name="camera_permission_granted">Autorisation de l\'appareil photo accordée</string>
+    <string name="camera_permission_denied">Autorisation de l\'appareil photo refusée</string>
+</resources>

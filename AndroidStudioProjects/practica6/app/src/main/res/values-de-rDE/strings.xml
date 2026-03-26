@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Praktik6</string>
+    <string name="titulo">TITEL</string>
+    <string name="subtitulo">App-Untertitel</string>
+    <string name="contador_titulo">ZÄHLER</string>
+    <string name="galeria_titulo">GALERIE</string>
+    <string name="descripcion_tecnica">BESCHREIBUNG</string>
+    <string name="descripcion">Dies ist eine Beispielbeschreibung für die App. Sie zeigt, wie der Text in verschiedenen Sprachen mit der neuen sowjetischen Benutzeroberfläche angezeigt wird.</string>
+    <string name="no_camera_app">Keine Kamera-App verfügbar</string>
+    <string name="camera_error">Fehler beim Öffnen der Kamera</string>
+    <string name="camera_permission_granted">Kameraerlaubnis erteilt</string>
+    <string name="camera_permission_denied">Kameraerlaubnis verweigert</string>
+</resources>

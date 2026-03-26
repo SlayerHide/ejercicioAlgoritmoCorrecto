@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Практика6</string>
+    <string name="titulo">ЗАГОЛОВОК</string>
+    <string name="subtitulo">Подзаголовок приложения</string>
+    <string name="contador_titulo">СЧЁТЧИК</string>
+    <string name="galeria_titulo">ГАЛЕРЕЯ</string>
+    <string name="descripcion_tecnica">ОПИСАНИЕ</string>
+    <string name="descripcion">Это пример описания для приложения.</string>
+    <string name="no_camera_app">Нет доступного приложения камеры</string>
+    <string name="camera_error">Ошибка открытия камеры</string>
+    <string name="camera_permission_granted">Разрешение на камеру предоставлено</string>
+    <string name="camera_permission_denied">В разрешении на камеру отказано</string>
+</resources>
